@@ -32,15 +32,16 @@ module.exports = {
       skipDryRun: true,
       gasPrice: 48100000000
     },
-    rinkeby: {
+    mumbai: {
       provider: () => new HDWalletProvider({
-        privateKeys: pk_keys,
-        providerOrUrl: "https://rinkeby.infura.io/v3/5b77088e66b04c48b4d94dfb18476dbd",
-        numberOfAddresses: 2
+        privateKeys: pk_keys_polygon,
+        providerOrUrl: `https://polygon-mumbai.g.alchemy.com/v2/xuJzIYY0NH_5FFSuKlRTgx_I8Y1HakGT`,
+        numberOfAddresses: 1
       }),
-      network_id: 4,
-      gas: 4500000,
-      gasPrice: 10000000000,
-  }
+      network_id: 80001,
+      confirmations: 2,
+      timeoutBlocks: 200,
+      skipDryRun: true
+    },
   }
 };
