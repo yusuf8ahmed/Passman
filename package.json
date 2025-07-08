@@ -1,0 +1,49 @@
+{
+  "name": "passman",
+  "version": "1.0.0",
+  "description": "A blockchain-based password manager that securely stores encrypted passwords on the Ethereum blockchain.",
+  "main": "truffle.config.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "dev": "npm run client:install && npm run client:start",
+    "client:install": "cd client && npm install",
+    "client:start": "cd client && npm start",
+    "client:build": "cd client && npm run build",
+    "client:test": "cd client && npm test",
+    "truffle:compile": "truffle compile",
+    "truffle:migrate": "truffle migrate",
+    "truffle:test": "truffle test",
+    "truffle:console": "truffle console",
+    "ganache": "ganache-cli",
+    "test": "truffle test",
+    "postinstall": "npm run client:install"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yusuf8ahmed/passman.git"
+  },
+  "keywords": [
+    "blockchain",
+    "ethereum",
+    "password-manager",
+    "truffle",
+    "react",
+    "web3"
+  ],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/yusuf8ahmed/passman/issues"
+  },
+  "homepage": "https://github.com/yusuf8ahmed/passman#readme",
+  "dependencies": {
+    "@truffle/hdwallet-provider": "^2.1.15",
+    "truffle": "^5.11.5"
+  },
+  "devDependencies": {
+    "@openzeppelin/contracts": "^4.9.6",
+    "ganache-cli": "^6.12.2"
+  }
+}

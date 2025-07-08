@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useRef } from "react";
+import { useState, useEffect, useRef } from "react";
 
 import { useWeb3React } from "@web3-react/core";
 import { UnsupportedChainIdError } from '@web3-react/core'
