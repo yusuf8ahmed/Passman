@@ -1,6 +1,6 @@
 # PassMan - Decentralized Password Manager
 
-A blockchain-based password manager that securely stores encrypted passwords on the Ethereum blockchain.
+A blockchain-based password manager that securely stores encrypted passwords on the blockchain.
 
 ## Features
 
@@ -13,7 +13,7 @@ A blockchain-based password manager that securely stores encrypted passwords on 
 
 - **Smart Contracts**: Solidity (deployed via Truffle)
 - **Frontend**: React with Chakra UI
-- **Blockchain**: Ethereum/Polygon
+- **Blockchain**: Polygon
 - **Encryption**: AES encryption using crypto-js
 - **Web3**: ethers.js and Web3React
 
